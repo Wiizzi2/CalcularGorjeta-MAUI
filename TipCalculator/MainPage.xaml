@@ -1,0 +1,98 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TipCalculator.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+
+
+            <HorizontalStackLayout>
+                <Label
+                     Text="Valor da refeição"/>
+
+                <Entry
+                     x:Name="RefeicaoEntry"
+                     Placeholder="Digite o valor da refeição"
+                     Keyboard="Numeric"
+                     SemanticProperties.Hint="Valor"
+                     VerticalTextAlignment="Center"/>
+            </HorizontalStackLayout>
+
+            <HorizontalStackLayout>
+                <Label
+                     Text="% da Gorjeta"/>
+
+                <Entry
+                     x:Name="GorjetaPorcentEntry"
+                     Placeholder="Digite a porcentagem da gorjeta"
+                     Keyboard="Numeric"
+                     SemanticProperties.Hint="Porcentagem da Gorjeta"
+                     VerticalTextAlignment="Center"/>
+   
+            </HorizontalStackLayout>
+
+            <HorizontalStackLayout>
+                <Label
+                    Text="Valor da Gorjeta"/>
+
+                <Entry
+                     x:Name="GorjetaEntry"
+                     SemanticProperties.Hint="Valor da Gorjeta"
+                     VerticalTextAlignment="Center"
+                     IsEnabled="False"/>
+                    
+                    
+            </HorizontalStackLayout>
+
+            <HorizontalStackLayout>
+                <Label
+                     Text="Valor Total"/>
+
+                <Entry
+                     x:Name="ValorTotalEntry"
+                     SemanticProperties.Hint="ValorTotal"
+                     VerticalTextAlignment="Center"
+                     IsEnabled="False"/>
+            </HorizontalStackLayout>
+            
+            <HorizontalStackLayout>
+                <Label
+                    Text="Quantidade de Pessoas"/>
+
+                <Entry
+                    x:Name="QtdPessoasEntry"
+                    Placeholder="Digite a quantidade de pessoas"
+                    Keyboard="Numeric"
+                    SemanticProperties.Hint="Quantidade de pessoas"
+                    VerticalTextAlignment="Center"/>
+                
+            </HorizontalStackLayout>
+
+            <HorizontalStackLayout>
+                <Label
+                    Text="Valor Por Pessoa"/>
+
+                <Entry
+                    x:Name="ValorPorPessoaEntry"
+                    SemanticProperties.Hint="Valor por Pessoa"
+                    VerticalTextAlignment="Center"
+                    IsEnabled="False"/>
+                    
+            </HorizontalStackLayout>
+
+            <Button
+                x:Name="CalcularGorjetaButton"
+                Text="Calcular"
+                SemanticProperties.Hint="Calcular gorjeta e divisão por pessoa"
+                Clicked="CalcularGorjetaButton_Clicked"/>
+
+
+
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
