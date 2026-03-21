@@ -4,14 +4,20 @@
              x:Class="TipCalculator.MainPage">
 
     <ScrollView>
+        
         <VerticalStackLayout
+            VerticalOptions="Center"
+            HorizontalOptions="Center"
             Padding="30,0"
             Spacing="25">
 
 
-            <HorizontalStackLayout>
+            <HorizontalStackLayout
+                HorizontalOptions="Start"
+                VerticalOptions="Center">
                 <Label
-                     Text="Valor da refeição"/>
+                     Text="Valor da refeição"
+                     VerticalTextAlignment="Center"/>
 
                 <Entry
                      x:Name="RefeicaoEntry"
@@ -21,9 +27,13 @@
                      VerticalTextAlignment="Center"/>
             </HorizontalStackLayout>
 
-            <HorizontalStackLayout>
+            <HorizontalStackLayout
+                HorizontalOptions="Start"
+                VerticalOptions="Center">
+
                 <Label
-                     Text="% da Gorjeta"/>
+                     Text="% da Gorjeta"
+                     VerticalTextAlignment="Center"/>
 
                 <Entry
                      x:Name="GorjetaPorcentEntry"
@@ -34,9 +44,34 @@
    
             </HorizontalStackLayout>
 
-            <HorizontalStackLayout>
+            <HorizontalStackLayout
+                HorizontalOptions="Start"
+                VerticalOptions="Center">
+                
+             <Slider
+                Minimum="6"
+                Maximum="100"
+                SemanticProperties.Description="Porcentagem da gorjeta"
+                ValueChanged="Slider_ValueChanged"
+                WidthRequest="150"
+                />
+
+             <Label 
+                x:Name="displayLabel"
+                HorizontalOptions="Start"
+                VerticalOptions="Center"
+                VerticalTextAlignment="Center"/>
+
+
+            </HorizontalStackLayout>
+
+                
+            <HorizontalStackLayout
+                HorizontalOptions="Start"
+                VerticalOptions="Center">
                 <Label
-                    Text="Valor da Gorjeta"/>
+                    Text="Valor da Gorjeta"
+                    VerticalTextAlignment="Center"/>
 
                 <Entry
                      x:Name="GorjetaEntry"
@@ -47,9 +82,12 @@
                     
             </HorizontalStackLayout>
 
-            <HorizontalStackLayout>
+            <HorizontalStackLayout
+                HorizontalOptions="Start"
+                VerticalOptions="Center">
                 <Label
-                     Text="Valor Total"/>
+                     Text="Valor Total"
+                    VerticalTextAlignment="Center"/>
 
                 <Entry
                      x:Name="ValorTotalEntry"
@@ -58,9 +96,12 @@
                      IsEnabled="False"/>
             </HorizontalStackLayout>
             
-            <HorizontalStackLayout>
+            <HorizontalStackLayout
+                HorizontalOptions="Start"
+                VerticalOptions="Center">
                 <Label
-                    Text="Quantidade de Pessoas"/>
+                    Text="Quantidade de Pessoas"
+                    VerticalTextAlignment="Center"/>
 
                 <Entry
                     x:Name="QtdPessoasEntry"
@@ -71,9 +112,12 @@
                 
             </HorizontalStackLayout>
 
-            <HorizontalStackLayout>
+            <HorizontalStackLayout
+                HorizontalOptions="Start"
+                VerticalOptions="Center">
                 <Label
-                    Text="Valor Por Pessoa"/>
+                    Text="Valor Por Pessoa"
+                    VerticalTextAlignment="Center"/>
 
                 <Entry
                     x:Name="ValorPorPessoaEntry"
@@ -83,12 +127,14 @@
                     
             </HorizontalStackLayout>
 
+            <HorizontalStackLayout>
             <Button
                 x:Name="CalcularGorjetaButton"
                 Text="Calcular"
                 SemanticProperties.Hint="Calcular gorjeta e divisão por pessoa"
-                Clicked="CalcularGorjetaButton_Clicked"/>
-
+                Clicked="CalcularGorjetaButton_Clicked"
+                FontSize="30"/>
+            </HorizontalStackLayout>
 
 
 
