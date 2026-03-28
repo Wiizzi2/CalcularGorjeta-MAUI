@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TipCalculator.SobrePage"
+             Title="SobrePage">
+    <Grid>
+        <Image Source="ss.gif"
+               IsAnimationPlaying="True"
+               Aspect="AspectFill" />
+        <BoxView Color="Black" 
+                 Opacity="0.9" />
+        <VerticalStackLayout
+            VerticalOptions="Start"
+            HorizontalOptions="Center"
+            Padding="30,0"
+            Spacing="25">
+
+
+        <Border StrokeShape="Ellipse"
+                HeightRequest="250"
+                WidthRequest="250"
+                HorizontalOptions="Center"
+                StrokeThickness="3"
+                Stroke="DeepSkyBlue">
+
+            <Image Source="gojo1.jpg"
+                   Aspect="AspectFill">
+            </Image>
+
+        </Border>
+
+        <Label 
+                Text="Bem Vindo ao Meu Perfil de Dev!"
+                VerticalOptions="Center" 
+                HorizontalOptions="Center" 
+                FontSize="Subtitle" 
+                TextColor="White"/>
+
+        <Label
+            Text="| Feito por Gabriel Coelho |"
+            VerticalOptions="Center"
+            HorizontalOptions="Center"
+            FontSize="Title"
+            TextColor="White" />
+
+        <Button
+            x:Name="GitHubLinkButton"
+            Text="Meu GitHub"
+            SemanticProperties.Hint="Levar o viewer para o meu github"
+            BackgroundColor="CornflowerBlue" 
+            TextColor="White"
+            FontSize="18"
+            FontAttributes="Bold"
+            CornerRadius="12"
+            HeightRequest="50"
+            WidthRequest="200"
+            Clicked="GitHubLinkButton_Clicked"
+            />
+
+
+
+        </VerticalStackLayout>
+    </Grid>
+</ContentPage>

@@ -19,6 +19,11 @@ namespace TipCalculator
                 double gorjeta = refeicao * (gorjetaporcent / 100);
                 double valorTotal = refeicao + gorjeta;
                 double ValorPorPessoa = valorTotal / pessoas;
+
+                Calculadora calculadora = new Calculadora();
+                calculadora.DividirPorPessoa();
+
+
                 GorjetaEntry.Text = gorjeta.ToString("C");
                 ValorTotalEntry.Text = valorTotal.ToString("C");
                 ValorPorPessoaEntry.Text = ValorPorPessoa.ToString("C");

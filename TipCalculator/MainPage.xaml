@@ -4,13 +4,12 @@
              x:Class="TipCalculator.MainPage">
 
     <ScrollView>
-        
+
         <VerticalStackLayout
             VerticalOptions="Center"
             HorizontalOptions="Center"
             Padding="30,0"
             Spacing="25">
-
 
             <HorizontalStackLayout
                 HorizontalOptions="Start"
